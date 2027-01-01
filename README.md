@@ -73,5 +73,3 @@ Yield is a fixed fraction. Prices do not affect demand or returns.
   a case study and mathematical analysis. *Revista Investigación Operacional* 41(6), 893-901.
 - Wagner, H. M., Whitin, T. M. (1958). Dynamic version of the economic lot size model.
   *Management Science* 5(1), 89-96. https://doi.org/10.1287/mnsc.5.1.89
-
-AI assistance (Claude) was used in coding and drafting.
