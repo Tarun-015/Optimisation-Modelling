@@ -1,0 +1,13 @@
+{
+  "case_lp_bound": 550637.6245200001,
+  "saving_mean_pct": 11.234725571698442,
+  "saving_sd": 1.0428485054258836,
+  "saving_min": 9.219108438216871,
+  "saving_max": 13.436582284199982,
+  "payoff": {
+    "cost_best": 634580.0,
+    "cost_worst": 638092.0,
+    "co2_best": 10971.0,
+    "co2_worst": 12875.0
+  }
+}

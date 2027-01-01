@@ -1,0 +1,8 @@
+,Fresh only,Circular,High recovery cost (80)
+fresh_purchase,579000.0,345400.0,435000.0
+fresh_setup,36000.0,18000.0,24000.0
+recovery_processing,0.0,160600.0,144000.0
+recovery_setup,0.0,28000.0,16000.0
+holding,8580.0,13092.0,9980.0
+disposal,14600.0,0.0,5600.0
+shortage,0.0,0.0,0.0

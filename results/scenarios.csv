@@ -1,0 +1,8 @@
+scenario,total_cost,emissions,fresh_kg,usable_recovered_kg,returns_processed_pct,disposed_kg,mean_stock_kg,unmet_kg,orders,recovery_runs
+Fresh only,638180.0,15935.0,5790.0,0.0,0.0,2920.0,238.33,0.0,6,0
+Circular,565092.0,10971.0,3454.0,2336.0,100.0,0.0,227.0,0.0,3,7
+High recovery cost (80),634580.0,12875.0,4350.0,1440.0,61.64,1120.0,236.67,0.0,4,4
+Half the returns,596260.0,12910.0,4710.0,1080.0,92.47,110.0,345.0,0.0,4,3
+Low yield (0.60),626090.0,12695.0,4170.0,1620.0,92.47,220.0,255.83,0.0,4,6
+"Supply cap 450, fresh only",848600.0,14410.0,5180.0,0.0,0.0,2920.0,0.0,610.0,12,0
+"Supply cap 450, circular",586647.5,10971.0,3454.0,2336.0,100.0,0.0,62.5,0.0,8,7
